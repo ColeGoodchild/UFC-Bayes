@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+data/raw/
+data/processed/
+reports/
+.pytest_cache/
+
+# Local ledger and backups; rebuild from immutable reports or restore privately.
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Large local datasets and generated research outputs stay outside Git.
+data/
+reports/

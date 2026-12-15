@@ -1,0 +1,72 @@
+﻿{
+    "data":  [
+                 {
+                     "id":  93366,
+                     "ordering":  1,
+                     "card_section":  "main",
+                     "sport":  "mma",
+                     "weight_class":  "Lightweight",
+                     "division_slug":  "lightweight",
+                     "tournament":  null,
+                     "is_title":  false,
+                     "is_main":  true,
+                     "scheduled_rounds":  5,
+                     "status":  "completed",
+                     "fighter_a":  {
+                                       "id":  177,
+                                       "slug":  "charles-oliveira",
+                                       "name":  "Charles Oliveira",
+                                       "nickname":  "Do Bronxs",
+                                       "nationality":  "Brazil",
+                                       "country_code":  "BR"
+                                   },
+                     "fighter_b":  {
+                                       "id":  111,
+                                       "slug":  "diego-lopes",
+                                       "name":  "Diego Lopes",
+                                       "nickname":  null,
+                                       "nationality":  "Brazil",
+                                       "country_code":  "BR"
+                                   },
+                     "result":  {
+                                    "winner_fighter_id":  111,
+                                    "method":  "KO/TKO",
+                                    "method_normalized":  "ko_tko",
+                                    "finish_detail":  "Punches",
+                                    "finish_position":  "distance",
+                                    "finish_target":  "head",
+                                    "round":  1,
+                                    "time":  "0:58",
+                                    "time_seconds":  58,
+                                    "details":  "Punch to Head At Distance"
+                                },
+                     "referee":  "Jason Herzog",
+                     "bonus":  "Performance of the Night",
+                     "event":  {
+                                   "id":  2562,
+                                   "slug":  "ufc-335-2026-12-13",
+                                   "title":  "UFC 335: Oliveira vs Lopes",
+                                   "org":  "ufc",
+                                   "starts_at":  "2026-12-12T22:00:00.000Z"
+                               }
+                 }
+             ],
+    "meta":  {
+                 "order":  "newest",
+                 "filters":  {
+                                 "org":  "ufc",
+                                 "title_only":  false,
+                                 "method":  "any",
+                                 "division":  null,
+                                 "fighter":  null,
+                                 "winner":  null,
+                                 "from":  null,
+                                 "to":  null,
+                                 "main_events_only":  true
+                             },
+                 "pagination":  {
+                                    "next_cursor":  "eyJpZCI6OTMzNjYsInAiOjF9",
+                                    "has_more":  true
+                                }
+             }
+}

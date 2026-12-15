@@ -1,0 +1,15 @@
+# Paper recommendation settings and next policy
+
+Confirmed by the user on October 8, 2026: New York, USA; DraftKings and FanDuel; paper-only; $1,000 hypothetical initial bankroll. Recorded in `config/paper_research_preferences.json`. Account access is user-reported, not independently verified. No credentials, wager placement or deployment is needed.
+
+The objective is selective, sustainable net profitability. No procedure can promise maximum future profit. A high win probability can still be a poor bet at its offered price. The eventual dashboard should show estimated win probability, executable-price evidence, expected return after costs, uncertainty, stake, exposure remaining and a supported explanation—or a clear pass.
+
+The draft future policy retains both-fighters/two-prior-UFC-bouts eligibility and compares DraftKings/FanDuel at a common predeclared cutoff. The favored-side restriction follows the previous comparison, but choosing it after seeing those development results is itself model/strategy selection: only new prospective results can validate it. An either-side policy must remain separately labeled. Do not treat the earlier 76.4% development subset as a calibrated future win rate or a guaranteed betting edge.
+
+For comparison, retain $10 flat stakes and capped quarter Kelly: f = 0.25 * (p*d - 1)/(d - 1), with nonpositive values receiving zero, a 2% per-fight cap and 5% total exposure cap per event date. With a hypothetical $1,000 current bankroll these caps are $20 and $50. If aggregate proposed stakes exceed the date cap, scale them proportionally. Same-date stakes use opening bankroll and cannot spend presumed intra-card winnings. This is a research design, not a recommendation to wager; nominal Kelly depends on estimated probabilities being reliable. Prices, fees and a probability-uncertainty rule must be fixed before this policy is enrolled.
+
+No 70% confidence cutoff is silently reinstated. The next development task is to specify the decision cutoff and a conservative probability/cost sensitivity rule, assess their stability using chronological development folds, and then register one policy for later untouched cards. Parameters must not be repeatedly selected based on prospective returns. Maximum historical profit is not the selection objective; calibration, robustness, coverage and drawdown matter.
+
+The original eight October 10 paper selections retain the existing DraftKings EV>=5% flat-unit strategy. The baseline-versus-shrinkage probability study remains unchanged. This preferences file neither enrolls a new strategy nor substitutes recommendations for those frozen records. Current locked October 8 prices are historical snapshots, not live offers.
+
+Remaining external evidence: future outcomes, pre-decision price availability/limits and independently retained timestamp evidence. Those cannot be fabricated from user preferences. Paper work can proceed without additional user input or real wagers. Redacted quote captures may later strengthen availability evidence; never send credentials.

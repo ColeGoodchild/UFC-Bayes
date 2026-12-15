@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-10-08T23:06:02Z",
+  "jurisdiction": {
+    "country": "USA",
+    "state": "New York",
+    "source": "user-reported"
+  },
+  "bookmakers": [
+    "draftkings",
+    "fanduel"
+  ],
+  "mode": "paper_only",
+  "hypothetical_initial_bankroll_dollars": 1000,
+  "live_execution_enabled": false,
+  "deployment_enabled": false,
+  "goal": "Evaluate selective opportunities and stake sizing for sustainable net returns, with uncertainty and drawdown reported.",
+  "account_availability_verified": false,
+  "applies_to": "Future research design and paper dashboard context; does not modify existing frozen studies.",
+  "draft_future_strategy": {
+    "status": "experimental_design_stress_tested_not_registered_or_validated",
+    "minimum_observed_prior_ufc_bouts_each": 2,
+    "candidate_sides": "Model-favored fighter only; either-side selection remains a separately labeled experiment.",
+    "price_comparison": "Compare paired moneyline quotes across DraftKings and FanDuel at the same predeclared decision cutoff; never choose a later price retrospectively.",
+    "minimum_model_expected_return": 0.05,
+    "kelly_fraction": 0.25,
+    "maximum_bankroll_fraction_per_fight": 0.02,
+    "maximum_bankroll_fraction_per_event_date": 0.05,
+    "minimum_confidence_threshold": null,
+    "probability_uncertainty_adjustment": "Subtract 0.02 from selected-side probability for the candidate stress policy; heuristic assumption, not a statistically justified lower bound.",
+    "flat_stake_comparator_dollars": 10,
+    "ranking": "Fee-adjusted estimated expected return plus probability calibration/uncertainty and price quality; raw win probability alone is insufficient.",
+    "no_bet_conditions": [
+      "Either fighter lacks two observed prior UFC bouts",
+      "Unresolved identity or event mapping",
+      "No valid pre-decision price at the designated cutoff",
+      "Nonpositive expected return after the frozen costs/uncertainty rule",
+      "No remaining exposure budget"
+    ],
+    "provenance": "Sizing and EV values carried forward from existing research assumptions; not optimized or validated for these bookmakers.",
+    "winning_payout_haircut": 0.02,
+    "decision_cutoff": "12:00 UTC on the calendar day before the verified event date; collect within 30 minutes before cutoff, quote update no older than 60 minutes at cutoff. Missed cutoff is a documented skipped card.",
+    "price_selection": "At cutoff choose highest stressed price on the model-favored side across valid DraftKings/FanDuel paired quotes; deterministic bookmaker-name tie break. Never use later quotes.",
+    "enrollment": "No cards enrolled. Candidate requires a separately hashed prospective protocol; exclude October 10, 2026 and already inspected events.",
+    "stress_test_report": "reports/policy_sensitivity/20261008T230849217922Z",
+    "promotion_decision": "Do not promote: moderate stress erases flat profit and produces negative Kelly return."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model_name": "pooled_breakdown_logistic",
+  "display_name": "Logistic + pooled strike breakdowns",
+  "promoted_at": "2026-10-12T00:05:14.324541+00:00",
+  "promotion_authority": "User explicitly requested dashboard promotion on October 11, 2026",
+  "source_report": "detailed_round_research/20261011T225404781502Z",
+  "source_model_sha256": "e724e95c0d982a620bd73825d98d80ceb0d9420ddcf1b36d298462426bd7dda9",
+  "source_data_sha256": {
+    "fighter_rounds_full.parquet": "b239478908e57b905ba8d624b4d7f057513668e1bf7b096c56c1e5d06bfdb462",
+    "fight_history_full.parquet": "01430454bd39bc8da616ffb10d47383082316b93466ea1b5e8cca0b9e2e53a84",
+    "matchup_features.parquet": "f6469d1236f7a2af6184df51b1ca06dde1f79745ddb423ea00642d315f52baca"
+  },
+  "feature_count": 57,
+  "train_end": "2026-10-10",
+  "calibration_mode": "raw",
+  "development_accuracy": 0.6067340067340067,
+  "development_log_loss": 0.6621094161346127,
+  "development_cohort": "2970 year-forward 2019-2024 fights, including rookie matchups; no experience filter",
+  "experienced_subset_accuracy": 0.6161510225485055,
+  "experienced_subset_log_loss": 0.6524288883016378,
+  "experienced_subset_n": 1907,
+  "profitability_established": false,
+  "model_sha256": "e724e95c0d982a620bd73825d98d80ceb0d9420ddcf1b36d298462426bd7dda9"
+}

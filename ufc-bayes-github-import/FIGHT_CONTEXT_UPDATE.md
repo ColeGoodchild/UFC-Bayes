@@ -1,0 +1,9 @@
+# Sourced context and prospective status
+
+The local dashboard now shows supporting/cautionary descriptive history in Fight Details, with linked UFCStats source bouts. Scope is observed UFC history only; same-day/future fights and history beyond each lock's cutoff are excluded. Current win/loss streak uses decisive bouts, explicitly skipping draws/no-contests. Recent finishes use the last up to five observed bouts, with the denominator shown. Missed weight, short notice and injury/camp information remain unknown rather than guessed. Source availability is not independently timestamp-authenticated.
+
+Evidence sidecars are immutable-by-workflow and hash-checked; they do not alter locked forecasts or explain measured model contributions. This is a deterministic factual foundation for future AI narration, not an LLM integration. Historical context features must be tested chronologically before changing probabilities. No paid requests were made.
+
+The prospective paper study remains registered with one card, eight pending selections and no settled outcomes. Its fixed strategy is independent of dashboard history/confidence filters and exploratory Kelly comparisons. The Data & results tab displays current cohort status, ROI (unavailable until settled), and the deployment gate. Existing outcome reconciliation and frozen primary-review safeguards remain in force. No real bet, deployment or model promotion occurs.
+
+Next: after the event, collect and reconcile official outcomes against the locked identities; append scoring reports. For subsequent cards, retain pre-event prediction and price snapshots with quote/collection times and independent availability evidence. Add sourced weigh-in/notice records only when available, then evaluate a separate contextual challenger. Prediction-market integrations remain planned rather than connected.
